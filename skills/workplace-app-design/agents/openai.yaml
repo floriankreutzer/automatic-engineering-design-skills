@@ -1,0 +1,6 @@
+interface:
+  display_name: "Workplace App Design"
+  short_description: "Plan and review accessible Workplace web and PWA flows"
+  default_prompt: "Use $workplace-app-design to review a Workplace workflow across both brands and themes against current project requirements."
+policy:
+  allow_implicit_invocation: true

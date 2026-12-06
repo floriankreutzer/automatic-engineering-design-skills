@@ -1,6 +1,6 @@
 # Pavurel Design Engineering Skills
 
-A curated fork of [Emil Kowalski's design engineering skills](https://github.com/emilkowalski/skills), adapted for Pavurel's Conference Manager website, Customer application and Platform interface.
+A curated fork of [Emil Kowalski's design engineering skills](https://github.com/emilkowalski/skills), adapted for Workplace and the Conference Manager marketing website, Customer application and Platform interface.
 
 Use these profiles to locate and apply the target project's existing requirements. Specialists supply focused design and engineering methods. Read [AGENTS.md](AGENTS.md) when maintaining this collection.
 
@@ -12,6 +12,7 @@ Confluence documents durable decisions, rationale, procedures, source links and 
 
 | Target | Authoritative entry | Profile |
 | --- | --- | --- |
+| Workplace web and PWA | Target checkout’s `AGENTS.md` and [Workplace scope matrix](skills/workplace-app-design/references/required-design-review.md) | `workplace-app-design` |
 | Marketing website | [Website AGENTS.md](https://github.com/floriankreutzer/conference-manager-website/blob/main/AGENTS.md) | `pavurel-web-design` |
 | Customer and Platform UI | [Application AGENTS.md](https://github.com/floriankreutzer/conference-manager/blob/main/AGENTS.md) | `pavurel-app-design` |
 | Trusted backend/API | [API AGENTS.md](https://github.com/floriankreutzer/conference-manager-api/blob/main/AGENTS.md) | Repository requirements; UI profiles only for a separately scoped companion UI task |
@@ -19,18 +20,19 @@ Confluence documents durable decisions, rationale, procedures, source links and 
 
 When a profile/example conflicts with a current repository rule, follow the repository and identify the discrepancy. Do not weaken a rule to adopt a component. A reference to a profile does not install it.
 
-For Pavurel icon work, follow the [canonical icon system](https://github.com/floriankreutzer/conference-manager/blob/main/docs/ICON-SYSTEM.md) and the target repository's design system. Read the linked versioned asset manifests before reuse; distinguish the asset draft from an integrated component. Keep Microsoft sign-in and other provider marks separate from Pavurel functional icons, using their original assets and owning guidance. These profiles locate the shared policy rather than maintaining another icon catalogue.
+For Conference Manager icon work, follow the [canonical icon system](https://github.com/floriankreutzer/conference-manager/blob/main/docs/ICON-SYSTEM.md) and the target repository's design system. Read the linked versioned asset manifests before reuse; distinguish the asset draft from an integrated component. Keep Microsoft sign-in and other provider marks separate from Pavurel functional icons, using their original assets and owning guidance. These profiles locate the shared policy rather than maintaining another icon catalogue.
 
 ## All skills are mandatory within scope
 
-The complete collection contains **20 skills**. [SKILL_POLICY.md](SKILL_POLICY.md) defines their required applicability and completion gate. There are no optional specialist installations or separate invocation requirements. Assess all catalog entries at the start of a task and apply every matching skill. Record each as **applied**, **not applicable with a concrete reason**, or **blocked**. Missing sources or tools must not be silently skipped or reported as a successful review.
+The complete collection contains **21 skills**. [SKILL_POLICY.md](SKILL_POLICY.md) defines their required applicability and completion gate. There are no optional specialist installations or separate invocation requirements. Assess all catalog entries at the start of a task and apply every matching skill. Record each as **applied**, **not applicable with a concrete reason**, or **blocked**. Missing sources or tools must not be silently skipped or reported as a successful review.
 
-For every Pavurel UI design-planning, implementation or review task, the required baseline is:
+For every Workplace or Conference Manager UI design-planning, implementation or review task, the required baseline is:
 
 | Scope | Required skills |
 | --- | --- |
 | Marketing website | `pavurel-web-design`, `impeccable`, `design-taste-frontend`, `emil-design-eng`, `break-ui`, `mobile-native`, `21st-design-research` |
 | Customer and Platform | `pavurel-app-design`, `impeccable`, `design-taste-frontend`, `emil-design-eng`, `break-ui`, `mobile-native`, `21st-design-research` |
+| Workplace, including the Pavurel theme | `workplace-app-design`, `impeccable`, `design-taste-frontend`, `emil-design-eng`, `break-ui`, `mobile-native`, `21st-design-research` |
 | Further matching work | `apple-design`, `pick-ui-library`, `prototype`, `animate`, `review-animations`, `animation-performance`, `find-animation-opportunities`, `improve-animations`, `animation-vocabulary`, `ask-sonner`, `animate-expo`, `write-swift`, according to the full policy |
 
 Use Impeccable's reference-only critique, usability, states and finishing guidance. Apply Taste to hierarchy, typography, spacing, copy and visual coherence, adapting it to operational screens or marketing pages as appropriate. Preserve the target brand, native components, approved content and architecture. Detailed surface guidance is bundled in each profile's `references/required-design-review.md`.
@@ -41,7 +43,7 @@ Each skill links a self-contained copy of the policy. Reuse sources already read
 
 ## Required 21st research
 
-[21st-design-research](skills/21st-design-research/SKILL.md) is part of the Pavurel baseline. Frame a concrete component/layout question, discover the actually available connection and run focused read-only catalog search. Record relevant source IDs, URLs, provenance, architecture fit and known limitations. No separate request naming 21st is needed.
+[21st-design-research](skills/21st-design-research/SKILL.md) is part of every UI baseline. Frame a concrete component/layout question, discover the actually available connection and run focused read-only catalog search. Record relevant source IDs, URLs, provenance, architecture fit and known limitations. No separate request naming 21st is needed.
 
 If the connection or required search is unavailable, mark that step **blocked** and continue independent work using existing project components. That fallback does not complete the 21st requirement. An actual relevant search with no suitable result is valid evidence. Source retrieval, hosted generation, installation and account changes remain distinct operations with their own scope, rights, entitlement and cost conditions. Installing this collection does not connect an account or add service calls to the shipped product.
 
@@ -50,7 +52,7 @@ If the connection or required search is unavailable, mark that step **blocked** 
 Creating or editing this repository does not automatically install skills in another project or deploy an application. Install the full catalog together to satisfy its source dependencies; invocation follows the applicability policy.
 
 1. Clone this fork into a source directory and check out the approved full commit.
-2. From the target project, run the pinned installer with all 20 named skills.
+2. From the target project, run the pinned installer with all 21 named skills.
 3. Choose **Project** at the installer's installation-scope prompt, inspect the resulting changes and preserve the project's existing conventions and instructions.
 
 Replace the example paths and `REVIEWED_COMMIT_SHA` with the actual reviewed values:
@@ -64,6 +66,7 @@ npx skills@1.7.4 add /path/to/design-skills \
   --agent codex \
   --skill pavurel-web-design \
   --skill pavurel-app-design \
+  --skill workplace-app-design \
   --skill impeccable \
   --skill design-taste-frontend \
   --skill emil-design-eng \
@@ -90,7 +93,7 @@ CLI syntax and version were checked against the official [skills 1.7.4 source](h
 
 ## Private ChatGPT plugin package
 
-The versioned manifest in `packaging/pavurel-design/plugin.json` and the network-free Python 3 builder package **all 20 skills**, including their complete reviewed resources, agent metadata and policy references. `skill-catalog.json` defines the explicit full inventory. `required-design-skills.json` pins Impeccable and Taste editions and resource hashes. Both inventories are included in the archive and recorded in source provenance.
+The versioned manifest in `packaging/pavurel-design/plugin.json` and the network-free Python 3 builder package **all 21 skills**, including their complete reviewed resources, agent metadata and policy references. `skill-catalog.json` defines the explicit full inventory. `required-design-skills.json` pins Impeccable and Taste editions and resource hashes. Both inventories are included in the archive and recorded in source provenance.
 
 The full validation suite requires Python 3 and Node 22+ for offline icon-helper regression checks. The archive builder itself requires only Python 3 and does not execute imported helpers.
 
@@ -100,7 +103,7 @@ From a reviewed checkout, run the validation and build with its accepted full co
 python3 -m unittest discover -s tests -v
 python3 scripts/package_pavurel_plugin.py \
   --source-ref REVIEWED_COMMIT_SHA \
-  --output dist/pavurel-design-1.1.0.zip
+  --output dist/pavurel-design-1.2.0.zip
 ```
 
 Verify that source inputs match that commit before building. The builder records the supplied ref and hashes; it does not independently authenticate the commit. It rejects catalog omissions, missing resources, divergent policy copies, incomplete routing tables, missing entrypoint policy links, disabled or ambiguous implicit invocation, invalid hashes, unsafe paths and symlink/source-overwrite hazards. Unlisted local files are excluded. Update the explicit inventory deliberately when resources change. Identical inputs produce the same archive with fixed ordering, timestamps and modes. Archives stay outside version control.
@@ -115,6 +118,7 @@ Naming the matching profile is enough to trigger the complete mandatory policy:
 
 - “Use `$pavurel-web-design` to review the German and English pages for duplicate content and demo CTA placement without editing.”
 - “Use `$pavurel-app-design` to improve the approved request-summary layout within the current application standards.”
+- “Use `$workplace-app-design` to review keyboard access to a Workplace board in both themes.”
 - “Use `$prototype` to compare two navigation alternatives in an isolated preview.”
 - “Use `$21st-design-research` to search for relevant review-panel patterns; do not retrieve code or generate variants.”
 
@@ -131,7 +135,7 @@ The fork started from upstream commit `2d228630ba1446365f614a108cb8252f1feda202`
 - Corrects visibility/focus, progressive enhancement, gesture zoom and prototype-isolation guidance.
 - Makes Motion performance advice version-aware and review heuristics contextual.
 - Corrects the prototype picker, Sonner option reference and identified native example errors.
-- Packages the complete collection and makes all 20 skills mandatory within their scope, including reviewed Impeccable and Taste sources.
+- Packages the complete collection and makes all 21 skills mandatory within their scope, including reviewed Impeccable and Taste sources.
 
 When updating from upstream, inspect the diff against these adaptations. Verify library advice against installed versions and primary documentation. Validate changed skill frontmatter, bundled relative links and examples that contain behavior; use realistic task checks for substantial instruction changes. Keep the policy, catalog, README and UI metadata aligned with the actual skills. Do not add production dependencies or publishing workflows merely to distribute Markdown skills.
 

@@ -163,6 +163,15 @@
       ]
     },
     {
+      "name": "workplace-app-design",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "references/required-design-review.md",
+        "references/skill-policy.md"
+      ]
+    },
+    {
       "name": "write-swift",
       "files": [
         "SKILL.md",

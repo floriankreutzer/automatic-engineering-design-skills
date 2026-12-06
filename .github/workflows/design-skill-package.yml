@@ -36,4 +36,4 @@ jobs:
           REVIEWED_REF="$(git rev-parse HEAD)"
           python3 scripts/package_pavurel_plugin.py \
             --source-ref "$REVIEWED_REF" \
-            --output dist/pavurel-design-1.1.0.zip
+            --output dist/pavurel-design-1.2.0.zip

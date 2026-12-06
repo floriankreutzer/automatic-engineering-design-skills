@@ -32,8 +32,16 @@ retain the full routing contract; package validation checks that copies agree.
 
 ## Required applicability catalog
 
-For every Pavurel website or Customer/Platform design-planning, implementation
-or review task, the baseline is the matching Pavurel profile plus `impeccable`,
+For UI design planning, implementation or review, choose exactly one profile
+per product surface. Use `workplace-app-design` for Workplace (WORC), including
+neutral sign-in and both Home and Pavurel workspaces. Within specialist guidance,
+Conference Manager routing and brand defaults never apply merely because a
+Workplace theme is named Pavurel. Use the Workplace profile's bundled
+`references/required-design-review.md` for its complete scope matrix.
+Use `pavurel-web-design` for Conference Manager marketing and `pavurel-app-design`
+for its Customer or Platform UI. Split mixed work by surface.
+
+The required baseline is the matching profile plus `impeccable`,
 `design-taste-frontend`, `emil-design-eng`, `break-ui`, `mobile-native` and
 `21st-design-research`. Apply them at a depth proportional to the actual task.
 Assess the remaining skills against the triggers below as well. Non-design
@@ -41,14 +49,15 @@ backend or repository-maintenance work does not acquire an unrelated UI task.
 
 | Skill | Required when | Application boundary |
 | --- | --- | --- |
+| `workplace-app-design` | Workplace web or PWA UI design, implementation or review | Use Workplace sources, neutral entry and shared Home and Pavurel interactions. |
 | `pavurel-web-design` | Pavurel marketing website design, content/layout, implementation or review | Use current website standards and Astro architecture. |
 | `pavurel-app-design` | Conference Manager Customer or Platform interface design, implementation or review | Keep operational state, role, API and native-component contracts. |
-| `impeccable` | Visual or interaction design, planning, critique or refinement; always in the Pavurel baseline | Use the included reference-only edition, with no engine or hooks. |
-| `design-taste-frontend` | Visual/content design, planning, critique or refinement; always in the Pavurel baseline | Adapt hierarchy, typography, spacing and copy to the surface; preserve approved brand and truthful content. |
-| `emil-design-eng` | UI interaction craft, hierarchy, feedback, implementation or review; always in the Pavurel baseline | Apply principles within existing components and accessibility rules. |
-| `break-ui` | UI layout/content/state planning, implementation or review; always in the Pavurel baseline | Assess relevant edge cases; only create synthetic fixtures when edits are authorized. |
-| `mobile-native` | Responsive web, touch, forms, navigation, viewport or mobile behavior; always in the Pavurel baseline | Assess mobile implications; distinguish source/emulation checks from real-device evidence. |
-| `21st-design-research` | UI design or component/layout decisions; always in the Pavurel baseline | Perform focused read-only catalog research through an available authorized connection; record a blocker if unavailable. |
+| `impeccable` | Visual or interaction design, planning, critique or refinement; always in each UI baseline | Use the included reference-only edition, with no engine or hooks. |
+| `design-taste-frontend` | Visual/content design, planning, critique or refinement; always in each UI baseline | Adapt hierarchy, typography, spacing and copy to the surface; preserve approved brand and truthful content. |
+| `emil-design-eng` | UI interaction craft, hierarchy, feedback, implementation or review; always in each UI baseline | Apply principles within existing components and accessibility rules. |
+| `break-ui` | UI layout/content/state planning, implementation or review; always in each UI baseline | Assess relevant edge cases; only create synthetic fixtures when edits are authorized. |
+| `mobile-native` | Responsive web, touch, forms, navigation, viewport or mobile behavior; always in each UI baseline | Assess mobile implications; distinguish source/emulation checks from real-device evidence. |
+| `21st-design-research` | UI design or component/layout decisions; always in each UI baseline | Perform focused read-only catalog research through an available authorized connection; record a blocker if unavailable. |
 | `apple-design` | Interaction, typography, gesture, continuity or platform-affordance design/review | Apply relevant principles without importing Apple's visual identity or requiring effects. |
 | `pick-ui-library` | Choosing or reviewing an implementation approach for frontend behavior or dependencies | Evaluate native/existing options first; a decision to add no library satisfies the method. |
 | `prototype` | A consequential design choice has unresolved alternatives, or comparing variants is in scope | Compare alternatives; build isolated previews only within authorized implementation/exploration. |
@@ -106,7 +115,7 @@ Maintain one compact coverage record for the complete catalog, using only:
   evidence actually examined. An unchanged design can be a supported outcome.
 - **Not applicable:** give a concrete task/surface/technology reason. Related
   exclusions may be grouped as long as every skill is named. Baseline skills
-  cannot be excluded from a Pavurel UI design task for convenience.
+  cannot be excluded from a covered UI design task for convenience.
 - **Blocked:** name the unavailable required source, connection, permission or
   check, its impact and the remaining work. This is not a passing result.
 

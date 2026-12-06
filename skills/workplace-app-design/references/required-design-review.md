@@ -1,0 +1,49 @@
+# Workplace scope and review matrix
+
+Apply **Baseline** to every Workplace UI design, implementation or review.
+**Task** and **Stack** entries are required when their stated condition holds.
+**Other product** entries are outside Workplace, including its Pavurel theme.
+For a mixed request, assess each product separately. For an API-only change
+with no UI decisions, the UI baseline does not apply.
+
+| Skill | Scope | Decision or trigger |
+| --- | --- | --- |
+| `workplace-app-design` | Baseline | Resolve Workplace sources and the active context before choosing components. |
+| `impeccable` | Baseline | Review task clarity, usability, recovery and missing states with reference guidance. |
+| `design-taste-frontend` | Baseline | Check density, type scale, spacing and copy within the approved operational design. |
+| `emil-design-eng` | Baseline | Check interaction feedback, focus continuity and predictable controls. |
+| `break-ui` | Baseline | Challenge long labels, narrow views, empty results, conflicting edits and denied actions. |
+| `mobile-native` | Baseline | Check touch, safe areas, software keyboard, scrolling and browser zoom. |
+| `21st-design-research` | Baseline | Search for a specific layout or component question using generic terms. Record source, fit and limitations. |
+| `apple-design` | Task | Evaluate platform conventions, typography, gesture alternatives or interaction continuity on Apple devices. |
+| `pick-ui-library` | Task | Choose or review a UI implementation approach. Compare existing and native controls before dependencies. |
+| `prototype` | Task | Compare unresolved consequential alternatives, e.g. tablet navigation. Build only if authorized. |
+| `find-animation-opportunities` | Task | Explore feedback or orientation during UI polish. Immediate feedback may suffice. |
+| `animate` | Task | Design or implement web motion, including cancellation and reduced motion. |
+| `review-animations` | Task | Review web interaction or motion for interruption, clarity and access. |
+| `animation-performance` | Task | Implement or review motion, select animation techniques or diagnose dropped frames. Separate measurements from hypotheses. |
+| `improve-animations` | Task | Review or improve motion across components, prioritizing evidenced issues. |
+| `animation-vocabulary` | Task | Specify or name a motion effect precisely for implementation or handoff. |
+| `ask-sonner` | Stack | Only when implementing or reviewing an approved or existing Sonner integration. A generic notice is insufficient. |
+| `animate-expo` | Stack | Only for actual React Native or Expo motion, gestures or related performance work. A PWA on iPhone is web work. |
+| `write-swift` | Stack | Only when working on actual Swift source. Safari testing alone does not qualify. |
+| `pavurel-app-design` | Other product | Conference Manager Customer and Platform interfaces only. |
+| `pavurel-web-design` | Other product | Conference Manager marketing website only. |
+
+## Evidence for the affected flow
+
+- Exercise Home and Pavurel in light and dark on desktop, tablet and phone.
+  Check neutral entry in both themes. Use the project's current viewport
+  matrix and browser requirements. Include narrow reflow, 200% zoom, touch
+  targets, keyboard traversal, visible focus, labels, contrast and accessible
+  feedback. Separate Chromium emulation, WebKit, Safari, VoiceOver and physical
+  device evidence. For planning, specify future checks without claiming passes.
+- Compare the changed states against approved references. For example, moving
+  a card needs an equivalent keyboard path, a clear destination, cancellation,
+  focus recovery and a safe conflict response. For forms check required fields,
+  retained input, translated labels and correction after an error.
+- For each skill record **applied** with source, decision and evidence,
+  **not applicable** with a concrete reason, or **blocked** with impact and
+  remaining work. Group only named entries sharing a reason. An unavailable
+  search is blocked. A real search with no suitable match is evidence.
+  A blocker prevents a complete review. Keep independent checks moving.

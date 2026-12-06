@@ -43,6 +43,7 @@ BASELINE_RESOURCES = {
     "pick-ui-library": [],
     "prototype": ["PICKER.md"],
     "review-animations": ["STANDARDS.md"],
+    "workplace-app-design": ["references/required-design-review.md"],
     "write-swift": [],
 }
 EXPECTED_SKILLS = set(BASELINE_RESOURCES) | {"impeccable", "design-taste-frontend"}
@@ -58,7 +59,7 @@ class PackageTests(unittest.TestCase):
         self.manifest = {
             "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
             "name": "pavurel-design",
-            "version": "1.1.0",
+            "version": "1.2.0",
             "extensions": {"com.openai": {"interface": {
                 "displayName": "Pavurel Design",
                 "shortDescription": "Pavurel design workflows",
@@ -147,7 +148,7 @@ class PackageTests(unittest.TestCase):
     def build(self, output=None, source_ref=SOURCE_REF):
         return PACKAGE.build(self.root, output or self.output, source_ref)
 
-    def test_complete_package_preserves_all_twenty_skills_and_resource_bytes(self):
+    def test_complete_package_preserves_all_catalog_skills_and_resource_bytes(self):
         result = self.build()
         self.assertEqual(set(result["skills"]), EXPECTED_SKILLS)
         self.assertEqual(result["source_ref"], SOURCE_REF)
@@ -255,7 +256,7 @@ class PackageTests(unittest.TestCase):
                     self.build()
                 self.assertFalse(self.output.exists())
 
-    def test_all_twenty_skills_must_exist_on_disk(self):
+    def test_all_catalog_skills_must_exist_on_disk(self):
         for name in sorted(EXPECTED_SKILLS):
             with self.subTest(name=name):
                 path = self.root / "skills" / name
@@ -538,7 +539,7 @@ class PackageTests(unittest.TestCase):
 
 
 class RepositoryPackageTests(unittest.TestCase):
-    def test_real_repository_build_includes_all_twenty_skills_and_their_resources(self):
+    def test_real_repository_build_includes_all_catalog_skills_and_their_resources(self):
         lock = json.loads((SOURCE_ROOT / LOCK_PATH).read_bytes())
         expected_paths = {
             "plugin.json", "LICENSE", "THIRD_PARTY_NOTICES.md", "NOTICE.md",

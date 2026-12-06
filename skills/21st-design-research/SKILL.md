@@ -1,6 +1,6 @@
 ---
 name: 21st-design-research
-description: Required component and layout research for every Pavurel UI design-planning, implementation and review task, and for other applicable UI decisions; no separate 21st request is needed. Start with available catalog search, record candidate provenance and assess fit against the target repository's current standards. Keep search, code retrieval, hosted generation and installation distinct; adapt selected ideas to the existing stack and do not imply that this skill installs or connects 21st.
+description: Required component and layout research for every Workplace or Conference Manager UI design-planning, implementation and review task, and for other applicable UI decisions; no separate 21st request is needed. Start with available catalog search, record candidate provenance and assess fit against the target repository's current standards. Keep search, code retrieval, hosted generation and installation distinct; adapt selected ideas to the existing stack and do not imply that this skill installs or connects 21st.
 ---
 
 # 21st Design Research
@@ -17,7 +17,7 @@ Use the catalog to answer a specific design question. Keep current repository re
 
 ## Establish scope and actual availability
 
-1. Read the target repository's `AGENTS.md` and its applicable central design, architecture, development, security, dependency, asset and validation sources. For Pavurel marketing or authenticated UI work, load the corresponding installed `pavurel-web-design` or `pavurel-app-design` profile; if its source is unavailable, record that applicable requirement as blocked and continue independent work from the repository sources.
+1. Read the target repository's `AGENTS.md` and its applicable central design, architecture, development, security, dependency, asset and validation sources. For Workplace, use `workplace-app-design` across both brands. For Conference Manager marketing or authenticated UI work, load the corresponding installed `pavurel-web-design` or `pavurel-app-design` profile; if its source is unavailable, record that applicable requirement as blocked and continue independent work from the repository sources.
 2. Identify the interface and decision in scope, such as a filter, review summary, form step or public comparison section. Check existing project components first.
 3. Discover the 21st tools actually exposed by the host. Use their observed schemas and connection state. [21st-reference.md](references/21st-reference.md) describes documented capabilities, not proof of a connected account or permission.
 4. Preserve a search-only instruction literally. If the needed connector/search is unavailable, mark the mandatory research step blocked and continue independent work with existing components or available public documentation. That fallback does not complete the 21st requirement. Do not invent results or identifiers, probe for credentials, configure another client, or treat a generic HTTP call as a verified connector test.
@@ -47,7 +47,7 @@ For the verified Conference Manager setup, website implementation belongs in Ast
 
 Verify code license and any attribution obligations separately from preview/image/icon rights. Keep the project's existing icon and approved brand asset system consistent. Respect its CSP and dependency process. A design-reference workflow should not add 21st requests to the shipped application.
 
-For Pavurel adaptations, read the [canonical icon system](https://github.com/floriankreutzer/conference-manager/blob/main/docs/ICON-SYSTEM.md) through the target design system. Retain its semantic motifs instead of importing a candidate's icon family. Keep Microsoft sign-in and other provider marks as unchanged official assets under their own guidance; do not generate or redraw them to match a catalogue example.
+For Conference Manager adaptations, read the [canonical icon system](https://github.com/floriankreutzer/conference-manager/blob/main/docs/ICON-SYSTEM.md) through the target design system. Retain its semantic motifs instead of importing a candidate's icon family. Keep Microsoft sign-in and other provider marks as unchanged official assets under their own guidance; do not generate or redraw them to match a catalogue example.
 
 Use isolated synthetic previews for alternatives. Implement only the selected, authorized change and run the target repository's required checks.
 

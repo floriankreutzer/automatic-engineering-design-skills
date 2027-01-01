@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "pavurel-design",
-  "version": "1.3.0",
-  "description": "Apply all 21 design skills by scope for Workplace, the Conference Manager website and Customer or Platform interfaces under current project standards.",
+  "version": "1.4.0",
+  "description": "Apply all 29 design skills by scope for Workplace web/PWA, native iOS, the Conference Manager website and Customer or Platform interfaces under current project standards.",
   "author": {
     "name": "Pavurel"
   },
@@ -13,7 +13,7 @@
       "interface": {
         "displayName": "Pavurel Design",
         "shortDescription": "Workplace and Pavurel design",
-        "longDescription": "Apply the complete reviewed design-skill catalog without separate opt-in. Each task records every skill as applied, not applicable with a scope reason, or blocked. Includes all 28 skills, supporting resources and source licenses. Existing project requirements govern; native specialists remain confined to compatible stacks. Impeccable is reference-only. Taste helpers and external research operations retain their task, tool and permission boundaries. Missing required sources or 21st search capabilities are reported explicitly.",
+        "longDescription": "Apply the complete reviewed design-skill catalog without separate opt-in. Each task records every skill as applied, not applicable with a scope reason, or blocked. Includes all 29 skills, supporting resources and source licenses. Existing project requirements govern; native specialists remain confined to compatible stacks. Impeccable is reference-only. Taste helpers and external research operations retain their task, tool and permission boundaries. Missing required sources or 21st search capabilities are reported explicitly.",
         "developerName": "Pavurel",
         "category": "Developer Tools",
         "capabilities": [],

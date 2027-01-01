@@ -12,7 +12,7 @@ invocation. Reuse sources already read and avoid recursive routing.
 
 ## Identify the product and the task
 
-Use this profile for Workplace UI planning, implementation and review. First
+Use this profile for Workplace web/PWA UI planning, implementation and review. Native Kreutzer-Nazarets Home SwiftUI work uses `kreutzer-home-ios-design`. First
 resolve the target checkout, its current root and nested `AGENTS.md`, `CODING.md`,
 `SECURITY.md`, design sources, tests and the affected components. For a candidate
 under `docs/toolchain/product-candidate/`, read its README and lab instructions.

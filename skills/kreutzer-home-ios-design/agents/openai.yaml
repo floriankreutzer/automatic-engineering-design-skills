@@ -1,0 +1,6 @@
+interface:
+  display_name: "Kreutzer Home iOS Design"
+  short_description: "Native SwiftUI design and review"
+  default_prompt: "Use $kreutzer-home-ios-design for the native iPhone task with the current project rules."
+policy:
+  allow_implicit_invocation: true

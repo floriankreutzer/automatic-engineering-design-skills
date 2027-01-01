@@ -12,6 +12,7 @@ Confluence documents durable decisions, rationale, procedures, source links and 
 
 | Target | Authoritative entry | Profile |
 | --- | --- | --- |
+| Kreutzer Home native iOS | Target checkout, Apple HIG and [native scope matrix](skills/kreutzer-home-ios-design/references/required-design-review.md) | `kreutzer-home-ios-design` |
 | Workplace web and PWA | Target checkout’s `AGENTS.md` and [Workplace scope matrix](skills/workplace-app-design/references/required-design-review.md) | `workplace-app-design` |
 | Marketing website | [Website AGENTS.md](https://github.com/floriankreutzer/conference-manager-website/blob/main/AGENTS.md) | `pavurel-web-design` |
 | Customer and Platform UI | [Application AGENTS.md](https://github.com/floriankreutzer/conference-manager/blob/main/AGENTS.md) | `pavurel-app-design` |
@@ -24,7 +25,7 @@ For Conference Manager icon work, follow the [canonical icon system](https://git
 
 ## All skills are mandatory within scope
 
-The complete collection contains **28 skills**. [SKILL_POLICY.md](SKILL_POLICY.md) defines their required applicability and completion gate. There are no optional specialist installations or separate invocation requirements. Assess all catalog entries at the start of a task and apply every matching skill. Record each as **applied**, **not applicable with a concrete reason**, or **blocked**. Missing sources or tools must not be silently skipped or reported as a successful review.
+The complete collection contains **29 skills**. [SKILL_POLICY.md](SKILL_POLICY.md) defines their required applicability and completion gate. There are no optional specialist installations or separate invocation requirements. Assess all catalog entries at the start of a task and apply every matching skill. Record each as **applied**, **not applicable with a concrete reason**, or **blocked**. Missing sources or tools must not be silently skipped or reported as a successful review.
 
 For every Workplace or Conference Manager UI design-planning, implementation or review task, the required baseline is:
 
@@ -32,7 +33,8 @@ For every Workplace or Conference Manager UI design-planning, implementation or 
 | --- | --- |
 | Marketing website | `pavurel-web-design`, `impeccable`, `design-taste-frontend`, `emil-design-eng`, `break-ui`, `mobile-native`, `21st-design-research` |
 | Customer and Platform | `pavurel-app-design`, `impeccable`, `design-taste-frontend`, `emil-design-eng`, `break-ui`, `mobile-native`, `21st-design-research` |
-| Workplace, including the Pavurel theme | `workplace-app-design`, `impeccable`, `design-taste-frontend`, `emil-design-eng`, `break-ui`, `mobile-native`, `21st-design-research` |
+| Native iOS | `kreutzer-home-ios-design`, `impeccable`, `design-taste-frontend`, `break-ui`, `apple-design`, `write-swift`, `21st-design-research` (visual only), plus separately available `swiftui-expert:swiftui-expert-skill` |
+| Workplace web/PWA, including the Pavurel theme | `workplace-app-design`, `impeccable`, `design-taste-frontend`, `emil-design-eng`, `break-ui`, `mobile-native`, `21st-design-research` |
 | Further matching work | `apple-design`, `pick-ui-library`, `prototype`, `animate`, `review-animations`, `animation-performance`, `find-animation-opportunities`, `improve-animations`, `animation-vocabulary`, `ask-sonner`, `animate-expo`, `write-swift`, according to the full policy |
 
 Use Impeccable's reference-only critique, usability, states and finishing guidance. Apply Taste to hierarchy, typography, spacing, copy and visual coherence, adapting it to operational screens or marketing pages as appropriate. Preserve the target brand, native components, approved content and architecture. Detailed surface guidance is bundled in each profile's `references/required-design-review.md`.
@@ -43,7 +45,7 @@ Each skill links a self-contained copy of the policy. Reuse sources already read
 
 ## Required 21st research
 
-[21st-design-research](skills/21st-design-research/SKILL.md) is part of every UI baseline. Frame a concrete component/layout question, discover the actually available connection and run focused read-only catalog search. Record relevant source IDs, URLs, provenance, architecture fit and known limitations. No separate request naming 21st is needed.
+[21st-design-research](skills/21st-design-research/SKILL.md) is part of every UI baseline. Frame a concrete component/layout question, discover the actually available connection and run focused read-only catalog search. For native SwiftUI use only generic visual references, never import web components. Record relevant source IDs, URLs, provenance, architecture fit and known limitations. No separate request naming 21st is needed.
 
 If the connection or required search is unavailable, mark that step **blocked** and continue independent work using existing project components. That fallback does not complete the 21st requirement. An actual relevant search with no suitable result is valid evidence. Source retrieval, hosted generation, installation and account changes remain distinct operations with their own scope, rights, entitlement and cost conditions. Installing this collection does not connect an account or add service calls to the shipped product.
 
@@ -52,7 +54,7 @@ If the connection or required search is unavailable, mark that step **blocked** 
 Creating or editing this repository does not automatically install skills in another project or deploy an application. Install the full catalog together to satisfy its source dependencies; invocation follows the applicability policy.
 
 1. Clone this fork into a source directory and check out the approved full commit.
-2. From the target project, run the pinned installer with all 28 named skills.
+2. From the target project, run the pinned installer with all 29 named skills.
 3. Choose **Project** at the installer's installation-scope prompt, inspect the resulting changes and preserve the project's existing conventions and instructions.
 
 Replace the example paths and `REVIEWED_COMMIT_SHA` with the actual reviewed values:
@@ -91,16 +93,17 @@ npx skills@1.7.4 add /path/to/design-skills \
   --skill fix-layout-shift \
   --skill gestures \
   --skill learn-taste \
-  --skill ui-research
+  --skill ui-research \
+  --skill kreutzer-home-ios-design
 ```
 
-All `agents/openai.yaml` files enable implicit invocation. This permits automatic task routing where the host supports that metadata; it does not enforce loading in every host or grant tools and permissions. If another supported agent is the target, choose it explicitly and inspect its equivalent invocation behavior. A partial installation leaves matching missing skills blocked.
+All `agents/openai.yaml` files enable implicit invocation. This permits automatic task routing where the host supports that metadata; it does not enforce loading in every host or grant tools and permissions. If another supported agent is the target, choose it explicitly and inspect its equivalent invocation behavior. A partial installation leaves matching missing skills blocked. The separate SwiftUI expert is required for native work and is not redistributed by this package; resolve its actual authorized source or report it blocked.
 
 CLI syntax and version were checked against the official [skills 1.7.4 source](https://github.com/vercel-labs/skills/tree/a80e4c9d12d607631249d4d7d059f835d4b2f13a). The installer has its own network and telemetry behavior; see its [documentation](https://github.com/vercel-labs/skills/blob/a80e4c9d12d607631249d4d7d059f835d4b2f13a/docs/troubleshooting.md). Review a CLI update deliberately instead of silently switching to `@latest`.
 
 ## Private ChatGPT plugin package
 
-The versioned manifest in `packaging/pavurel-design/plugin.json` and the network-free Python 3 builder package **all 28 skills**, including their complete reviewed resources, agent metadata and policy references. `skill-catalog.json` defines the explicit full inventory. `required-design-skills.json` pins Impeccable and Taste editions and resource hashes. Both inventories are included in the archive and recorded in source provenance.
+The versioned manifest in `packaging/pavurel-design/plugin.json` and the network-free Python 3 builder package **all 29 skills**, including their complete reviewed resources, agent metadata and policy references. `skill-catalog.json` defines the explicit full inventory. `required-design-skills.json` pins Impeccable and Taste editions and resource hashes. Both inventories are included in the archive and recorded in source provenance.
 
 The full validation suite requires Python 3 and Node 22+ for offline icon-helper regression checks. The archive builder itself requires only Python 3 and does not execute imported helpers.
 
@@ -110,7 +113,7 @@ From a reviewed checkout, run the validation and build with its accepted full co
 python3 -m unittest discover -s tests -v
 python3 scripts/package_pavurel_plugin.py \
   --source-ref REVIEWED_COMMIT_SHA \
-  --output dist/pavurel-design-1.3.0.zip
+  --output dist/pavurel-design-1.4.0.zip
 ```
 
 Verify that source inputs match that commit before building. The builder records the supplied ref and hashes; it does not independently authenticate the commit. It rejects catalog omissions, missing resources, divergent policy copies, incomplete routing tables, missing entrypoint policy links, disabled or ambiguous implicit invocation, invalid hashes, unsafe paths and symlink/source-overwrite hazards. Unlisted local files are excluded. Update the explicit inventory deliberately when resources change. Identical inputs produce the same archive with fixed ordering, timestamps and modes. Archives stay outside version control.
@@ -142,7 +145,7 @@ The fork started from upstream commit `2d228630ba1446365f614a108cb8252f1feda202`
 - Corrects visibility/focus, progressive enhancement, gesture zoom and prototype-isolation guidance.
 - Makes Motion performance advice version-aware and review heuristics contextual.
 - Corrects the prototype picker, Sonner option reference and identified native example errors.
-- Packages the complete collection and makes all 28 skills mandatory within their scope, including reviewed Impeccable and Taste sources.
+- Packages the complete collection and makes all 29 skills mandatory within their scope, including reviewed Impeccable and Taste sources.
 
 When updating from upstream, inspect the diff against these adaptations. Verify library advice against installed versions and primary documentation. Validate changed skill frontmatter, bundled relative links and examples that contain behavior; use realistic task checks for substantial instruction changes. Keep the policy, catalog, README and UI metadata aligned with the actual skills. Do not add production dependencies or publishing workflows merely to distribute Markdown skills.
 

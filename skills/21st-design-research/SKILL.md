@@ -17,7 +17,7 @@ Use the catalog to answer a specific design question. Keep current repository re
 
 ## Establish scope and actual availability
 
-1. Read the target repository's `AGENTS.md` and its applicable central design, architecture, development, security, dependency, asset and validation sources. For Workplace, use `workplace-app-design` across both brands. For Conference Manager marketing or authenticated UI work, load the corresponding installed `pavurel-web-design` or `pavurel-app-design` profile; if its source is unavailable, record that applicable requirement as blocked and continue independent work from the repository sources.
+1. Read the target repository's `AGENTS.md` and its applicable central design, architecture, development, security, dependency, asset and validation sources. For Workplace, use `workplace-app-design` across both web/PWA brands and `kreutzer-home-ios-design` for the native SwiftUI companion. For native iOS, use 21st for visual patterns only; Apple HIG and SDK documentation guide native implementation. Never import web code or send private project contents. For Conference Manager marketing or authenticated UI work, load the corresponding installed `pavurel-web-design` or `pavurel-app-design` profile; if its source is unavailable, record that applicable requirement as blocked and continue independent work from the repository sources.
 2. Identify the interface and decision in scope, such as a filter, review summary, form step or public comparison section. Check existing project components first.
 3. Discover the 21st tools actually exposed by the host. Use their observed schemas and connection state. [21st-reference.md](references/21st-reference.md) describes documented capabilities, not proof of a connected account or permission.
 4. Preserve a search-only instruction literally. If the needed connector/search is unavailable, mark the mandatory research step blocked and continue independent work with existing components or available public documentation. That fallback does not complete the 21st requirement. Do not invent results or identifiers, probe for credentials, configure another client, or treat a generic HTTP call as a verified connector test.
@@ -41,7 +41,7 @@ When a required entitlement is unavailable, stop that operation and complete the
 
 ## Adapt to the current project
 
-Explain which part of a candidate solves the task before coding. Use the existing components, semantic HTML, project tokens and localization. Inspect the actual source rather than inferring framework compatibility from a screenshot.
+Explain which part of a candidate solves the task before coding. Use the existing components, project tokens and localization; semantic HTML for web and native SwiftUI controls for native iOS. Inspect the actual source rather than inferring framework compatibility from a screenshot.
 
 For the verified Conference Manager setup, website implementation belongs in Astro/TypeScript and authenticated UI in native ES modules/DOM/CSS. A React/shadcn or HTML/Tailwind output is a reference requiring adaptation; it does not authorize adding those frameworks. Recheck the current architecture before later use.
 

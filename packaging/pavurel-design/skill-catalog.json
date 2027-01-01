@@ -157,6 +157,15 @@
       ]
     },
     {
+      "name": "kreutzer-home-ios-design",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "references/required-design-review.md",
+        "references/skill-policy.md"
+      ]
+    },
+    {
       "name": "learn-taste",
       "files": [
         "SKILL.md",

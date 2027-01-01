@@ -52,6 +52,7 @@ BASELINE_RESOURCES = {
     "gestures": [],
     "learn-taste": [],
     "ui-research": [],
+    "kreutzer-home-ios-design": ["references/required-design-review.md"],
 }
 EXPECTED_SKILLS = set(BASELINE_RESOURCES) | {"impeccable", "design-taste-frontend"}
 

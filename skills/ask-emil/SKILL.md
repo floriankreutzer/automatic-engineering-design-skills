@@ -11,6 +11,7 @@ Read and follow [the mandatory skill policy](references/skill-policy.md). Assess
 
 Read the actual entrypoints before describing their methods. Select the matching product profile and mandatory baseline, then the narrow specialists. A recommendation is not a request to execute or install.
 
+- For a native Kreutzer-Nazarets Home task, use `kreutzer-home-ios-design` and the separate SwiftUI expert source. Do not apply a web implementation recipe to SwiftUI.
 - UI references and evidence: `ui-research` with required `21st-design-research`; unresolved alternatives: `prototype`.
 - One web animation: `animate` and `emil-design-eng`; grouped motion: `choreograph`; direct manipulation: `gestures`; actual Expo: `animate-expo`.
 - Review existing motion: `review-animations`, `animation-performance`, `find-animation-opportunities`, and `improve-animations` as their scope applies.

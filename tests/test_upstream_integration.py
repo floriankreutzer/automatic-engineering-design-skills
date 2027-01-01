@@ -12,7 +12,7 @@ NEW_SKILLS = set('ask-emil choreograph find-me-a-prompt fix-layout-shift gesture
 class UpstreamIntegrationTests(unittest.TestCase):
     def test_existing_entrypoints_and_new_scoped_skills(self):
         data = json.loads((ROOT / 'packaging/pavurel-design/skill-catalog.json').read_text())
-        self.assertEqual({row['name'] for row in data['skills']}, OLD_SKILLS | NEW_SKILLS)
+        self.assertEqual({row['name'] for row in data['skills']}, OLD_SKILLS | NEW_SKILLS | {'kreutzer-home-ios-design'})
         for name in NEW_SKILLS:
             with self.subTest(name=name):
                 text = (ROOT / 'skills' / name / 'SKILL.md').read_text()

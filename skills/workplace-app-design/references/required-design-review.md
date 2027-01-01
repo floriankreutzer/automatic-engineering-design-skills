@@ -36,6 +36,7 @@ with no UI decisions, the UI baseline does not apply.
 | `gestures` | Task | Web drag, swipe, sheet or direct manipulation is in scope. Preserve accessible alternatives, native scrolling, pinch zoom and interruption. |
 | `learn-taste` | Task | User requests design-feedback learning or rule maintenance. Propose narrow rules grounded in confirmed preference; write only approved project rules. |
 | `ui-research` | Task | Explicit UI pattern research or a material design question requires references. Use authorized read-only sources, source-backed values and project constraints; does not replace required 21st research. |
+| `kreutzer-home-ios-design` | Other surface | Native SwiftUI companion only; web/PWA retains this profile. |
 
 ## Evidence for the affected flow
 

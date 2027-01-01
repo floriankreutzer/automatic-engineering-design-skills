@@ -16,7 +16,7 @@ class WorkplaceScopeTests(unittest.TestCase):
     def test_every_skill_has_one_decision_with_a_reason(self):
         rows = re.findall(r"^\| `([a-z0-9-]+)` \| ([^|]+) \| ([^|]+) \|$", MATRIX, re.M)
         self.assertCountEqual([name for name, _, _ in rows], NAMES)
-        self.assertEqual(len(NAMES), 28)
+        self.assertEqual(len(NAMES), 29)
         self.assertTrue(all(reason.strip() for _, _, reason in rows))
         groups = {}
         for name, scope, _ in rows:
@@ -25,6 +25,7 @@ class WorkplaceScopeTests(unittest.TestCase):
             "Baseline": {"workplace-app-design", "impeccable", "design-taste-frontend",
                          "emil-design-eng", "mobile-native", "break-ui", "21st-design-research"},
             "Other product": {"pavurel-app-design", "pavurel-web-design"},
+            "Other surface": {"kreutzer-home-ios-design"},
             "Stack": {"ask-sonner", "write-swift", "animate-expo"},
             "Task": {"apple-design", "pick-ui-library", "prototype", "find-animation-opportunities",
                      "animate", "review-animations", "animation-performance", "improve-animations",

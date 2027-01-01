@@ -16,7 +16,7 @@ class WorkplaceScopeTests(unittest.TestCase):
     def test_every_skill_has_one_decision_with_a_reason(self):
         rows = re.findall(r"^\| `([a-z0-9-]+)` \| ([^|]+) \| ([^|]+) \|$", MATRIX, re.M)
         self.assertCountEqual([name for name, _, _ in rows], NAMES)
-        self.assertEqual(len(NAMES), 21)
+        self.assertEqual(len(NAMES), 28)
         self.assertTrue(all(reason.strip() for _, _, reason in rows))
         groups = {}
         for name, scope, _ in rows:
@@ -28,7 +28,7 @@ class WorkplaceScopeTests(unittest.TestCase):
             "Stack": {"ask-sonner", "write-swift", "animate-expo"},
             "Task": {"apple-design", "pick-ui-library", "prototype", "find-animation-opportunities",
                      "animate", "review-animations", "animation-performance", "improve-animations",
-                     "animation-vocabulary"},
+                     "animation-vocabulary", "ask-emil", "choreograph", "find-me-a-prompt", "fix-layout-shift", "gestures", "learn-taste", "ui-research"},
         })
 
     def test_workplace_brand_does_not_switch_product(self):

@@ -122,3 +122,7 @@ For multiple plans, update the existing plan index or create one with execution 
 ## Tone
 
 State findings plainly with evidence. A short list of high-confidence, high-leverage plans beats a long padded one — "the motion here is already right" is a valid audit result. Flag uncertainty honestly: when feel can't be judged from code alone (a crossfade, a spring's bounce), say so and put a feel-check step in the plan instead of guessing.
+
+## Focused maintenance modes
+
+The upstream six modes complement the existing audit and planning workflow. Use [FIND](FIND.md) for opportunities, [REVIEW](REVIEW.md) for diff review, [PERFORMANCE](PERFORMANCE.md) for measured frame issues, [INTERRUPT](INTERRUPT.md) for mid-flight retargeting and cancellation, [REMOVE](REMOVE.md) for unnecessary motion, and the existing [AUDIT](AUDIT.md) for broader audits. [RULES](RULES.md) gives reference heuristics. Retain the dedicated existing `find-animation-opportunities`, `animation-performance`, and `review-animations` skills and apply their current safeguards. These files are supplementary examples; project tokens, actual measured impact, installed library version, accessible behavior and the authorized work mode override illustrative values. Never run a broad audit, remove motion, modify files, or use a browser just because a mode exists.

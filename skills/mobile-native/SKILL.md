@@ -34,7 +34,7 @@ Two failure modes, and the first is worse:
 
 ## Hard Rules
 
-1. **Every fix ships with the reason.** Each rule below has a *why*. Apply it where the why applies, not globally out of habit — `user-select: none` on body text is a defect, on a button it's correct.
+1. **Every fix ships with the reason.** Each rule below has a *why*. Apply it where the why applies, not globally out of habit — `user-select: none` on body text is a defect, on a button it's correct. Asked about one component, fix that component: a rule on `html` changes every other screen too, and nobody asked for that.
 2. **Media queries over device sniffing.** `(hover: hover)`, `(pointer: fine)`, `env()`, `dvh` — the platform tells you what it can do. Never branch on user agent strings or screen width to guess at touch.
 3. **Touch and mouse are not exclusive.** iPads with trackpads, laptops with touchscreens, phones with a mouse. Write for both at once; gate by capability, not by device.
 4. **Preserve browser zoom.** Do not use `user-scalable=no` or `maximum-scale=1`. Keep pinch zoom available on gesture surfaces too; `pan-x` or `pan-y` alone does not allow it. For unwanted focus zoom, check input font size instead.
@@ -84,6 +84,9 @@ iOS Safari and Android Chrome can provide a native tap highlight. Keep it unless
 ```css
 .button-with-custom-feedback {
   -webkit-tap-highlight-color: transparent;
+}
+.button-with-custom-feedback:active {
+  background: var(--gray-4);
 }
 ```
 
@@ -190,7 +193,7 @@ By default the browser letterboxes your page inside the safe area, leaving the n
 }
 ```
 
-`viewport-fit=cover` lets the page under the notch; `env(safe-area-inset-*)` gives you the insets to pad back out. Without the meta tag the `env()` values are all `0px`. Fixed headers, bottom tab bars, toasts, and sheets are the elements that need this; normal page content usually gets it for free through the header's padding. Give `env()` a fallback (`env(safe-area-inset-bottom, 0px)`) when the value is used in a calc.
+`viewport-fit=cover` lets the page under the notch; `env(safe-area-inset-*)` gives you the insets to pad back out. Without the meta tag the `env()` values are all `0px`. The inset adds to the element's height, so don't count it twice: put the bar's own height on the row inside it, or use `box-sizing: border-box` with `height: calc(56px + env(safe-area-inset-bottom))`, and reserve that same total at the end of the page. Fixed headers, bottom tab bars, toasts, and sheets are the elements that need this; normal page content usually gets it for free through the header's padding. Give `env()` a fallback (`env(safe-area-inset-bottom, 0px)`) when the value is used in a calc.
 
 ### 8. Long-press selects button text
 
@@ -236,7 +239,7 @@ The status bar and the browser chrome take their color from `theme-color`. One v
 <meta name="color-scheme" content="light dark" />
 ```
 
-Match the value to the color at the very top of your page — the header background, not the brand color. In Next.js set it through the `viewport` export (`themeColor: [{ media, color }]`). If the app switches theme with a class rather than the OS setting, update the tag from JavaScript on toggle. For an installed PWA, `apple-mobile-web-app-status-bar-style` and the manifest's `theme_color`/`background_color` are the same decision.
+Match the value to the color at the very top of your page — the header background, not the brand color. In Next.js set it through the `viewport` export (`themeColor: [{ media, color }]`). If the app switches theme with a class rather than the OS setting, update the tag from JavaScript on toggle. For an installed PWA, set the manifest's `theme_color`/`background_color` to the same colors; `apple-mobile-web-app-status-bar-style` picks `default`, `black`, or `black-translucent`.
 
 ### 11. Right in Chrome, wrong on phone
 
@@ -260,7 +263,7 @@ Adapt this starting point to the app and its supported browsers. Preserve existi
 ```
 
 ```css
-html {
+.card {
   -webkit-text-size-adjust: 100%; /* no font inflation in landscape */
 }
 
@@ -270,6 +273,9 @@ input, textarea, select {
 
 button, [role="button"], .button {
   touch-action: manipulation;
+}
+
+button, [role="button"] {
   user-select: none;
   -webkit-user-select: none;
 }
@@ -313,3 +319,11 @@ Don't pad this into a report. The code is the deliverable.
 ## Tone
 
 Opinionated and brief. Most of these are one line; say the line and the reason and move on. When the honest answer is "I can't verify this without a device," say that instead of claiming it's fixed.
+
+---
+
+Before/after examples and docs for this skill: https://aiforui.dev/skills/mobile-native
+
+## Safe-area and component-local refinement
+
+Keep browser tap feedback unless the affected component has an accessible replacement; a rule on `html` affects unrelated controls. Reserve the exact same total bottom-bar height including the safe-area inset in the content; avoid double counting by sizing an inner row or a border-box. Use manifest theme/background colors consistent with supported themes; Apple status-bar style is a separate choice among supported values.

@@ -125,3 +125,7 @@ Be specific and cite `file:line`. Reuse project values; [STANDARDS.md](STANDARDS
 
 - Prefer CSS transitions/`@starting-style`/WAAPI for predetermined motion; JS/springs for dynamic, interruptible, gesture-driven motion.
 - When unsure whether motion feels right, recommend reviewing it in slow motion / frame-by-frame and with fresh eyes the next day rather than guessing.
+
+## Related upstream focus
+
+Use the new `improve-animations` interruption and removal modes for relevant existing behavior, preserving this review checklist, actual user authorization and measured severity.

@@ -65,3 +65,7 @@ and product restrictions are excluded from these source snapshots.
 Update sources and their lock deliberately, preserve attribution, inspect
 changed executable behavior, and run the repository's package tests. Updating
 the source does not automatically update an account plugin or any application.
+
+## Emil Kowalski upstream update
+
+Reviewed original revision `68bb9f8d35d914dc699e2e2e0540ab88d80f3717` (MIT, root LICENSE); see [integration record](docs/upstream-integration-2027-01-01.md). New or adapted source guidance remains subject to Pavurel project policies. Third-party prompt bodies and provider publishing configuration are not included.

@@ -24,7 +24,7 @@ For Conference Manager icon work, follow the [canonical icon system](https://git
 
 ## All skills are mandatory within scope
 
-The complete collection contains **21 skills**. [SKILL_POLICY.md](SKILL_POLICY.md) defines their required applicability and completion gate. There are no optional specialist installations or separate invocation requirements. Assess all catalog entries at the start of a task and apply every matching skill. Record each as **applied**, **not applicable with a concrete reason**, or **blocked**. Missing sources or tools must not be silently skipped or reported as a successful review.
+The complete collection contains **28 skills**. [SKILL_POLICY.md](SKILL_POLICY.md) defines their required applicability and completion gate. There are no optional specialist installations or separate invocation requirements. Assess all catalog entries at the start of a task and apply every matching skill. Record each as **applied**, **not applicable with a concrete reason**, or **blocked**. Missing sources or tools must not be silently skipped or reported as a successful review.
 
 For every Workplace or Conference Manager UI design-planning, implementation or review task, the required baseline is:
 
@@ -52,7 +52,7 @@ If the connection or required search is unavailable, mark that step **blocked** 
 Creating or editing this repository does not automatically install skills in another project or deploy an application. Install the full catalog together to satisfy its source dependencies; invocation follows the applicability policy.
 
 1. Clone this fork into a source directory and check out the approved full commit.
-2. From the target project, run the pinned installer with all 21 named skills.
+2. From the target project, run the pinned installer with all 28 named skills.
 3. Choose **Project** at the installer's installation-scope prompt, inspect the resulting changes and preserve the project's existing conventions and instructions.
 
 Replace the example paths and `REVIEWED_COMMIT_SHA` with the actual reviewed values:
@@ -84,7 +84,14 @@ npx skills@1.7.4 add /path/to/design-skills \
   --skill animation-vocabulary \
   --skill ask-sonner \
   --skill animate-expo \
-  --skill write-swift
+  --skill write-swift \
+  --skill ask-emil \
+  --skill choreograph \
+  --skill find-me-a-prompt \
+  --skill fix-layout-shift \
+  --skill gestures \
+  --skill learn-taste \
+  --skill ui-research
 ```
 
 All `agents/openai.yaml` files enable implicit invocation. This permits automatic task routing where the host supports that metadata; it does not enforce loading in every host or grant tools and permissions. If another supported agent is the target, choose it explicitly and inspect its equivalent invocation behavior. A partial installation leaves matching missing skills blocked.
@@ -93,7 +100,7 @@ CLI syntax and version were checked against the official [skills 1.7.4 source](h
 
 ## Private ChatGPT plugin package
 
-The versioned manifest in `packaging/pavurel-design/plugin.json` and the network-free Python 3 builder package **all 21 skills**, including their complete reviewed resources, agent metadata and policy references. `skill-catalog.json` defines the explicit full inventory. `required-design-skills.json` pins Impeccable and Taste editions and resource hashes. Both inventories are included in the archive and recorded in source provenance.
+The versioned manifest in `packaging/pavurel-design/plugin.json` and the network-free Python 3 builder package **all 28 skills**, including their complete reviewed resources, agent metadata and policy references. `skill-catalog.json` defines the explicit full inventory. `required-design-skills.json` pins Impeccable and Taste editions and resource hashes. Both inventories are included in the archive and recorded in source provenance.
 
 The full validation suite requires Python 3 and Node 22+ for offline icon-helper regression checks. The archive builder itself requires only Python 3 and does not execute imported helpers.
 
@@ -103,7 +110,7 @@ From a reviewed checkout, run the validation and build with its accepted full co
 python3 -m unittest discover -s tests -v
 python3 scripts/package_pavurel_plugin.py \
   --source-ref REVIEWED_COMMIT_SHA \
-  --output dist/pavurel-design-1.2.0.zip
+  --output dist/pavurel-design-1.3.0.zip
 ```
 
 Verify that source inputs match that commit before building. The builder records the supplied ref and hashes; it does not independently authenticate the commit. It rejects catalog omissions, missing resources, divergent policy copies, incomplete routing tables, missing entrypoint policy links, disabled or ambiguous implicit invocation, invalid hashes, unsafe paths and symlink/source-overwrite hazards. Unlisted local files are excluded. Update the explicit inventory deliberately when resources change. Identical inputs produce the same archive with fixed ordering, timestamps and modes. Archives stay outside version control.
@@ -135,13 +142,15 @@ The fork started from upstream commit `2d228630ba1446365f614a108cb8252f1feda202`
 - Corrects visibility/focus, progressive enhancement, gesture zoom and prototype-isolation guidance.
 - Makes Motion performance advice version-aware and review heuristics contextual.
 - Corrects the prototype picker, Sonner option reference and identified native example errors.
-- Packages the complete collection and makes all 21 skills mandatory within their scope, including reviewed Impeccable and Taste sources.
+- Packages the complete collection and makes all 28 skills mandatory within their scope, including reviewed Impeccable and Taste sources.
 
 When updating from upstream, inspect the diff against these adaptations. Verify library advice against installed versions and primary documentation. Validate changed skill frontmatter, bundled relative links and examples that contain behavior; use realistic task checks for substantial instruction changes. Keep the policy, catalog, README and UI metadata aligned with the actual skills. Do not add production dependencies or publishing workflows merely to distribute Markdown skills.
 
 The public source maps were checked on 2026-10-24 against website `63c72fed1502bc43b4142900f87d052a8b967350` and application `03cc888b434deaada756447359703a166cd85c23`. They point to current target-project sources instead of treating those snapshots as permanent specifications. Keep internal business and customer data outside this public repository.
 
 Icon-routing references were reviewed separately on 2026-10-27 against the published application source [`a39664b20bef4d32a897577f0127bda74d86b28f`](https://github.com/floriankreutzer/conference-manager/commit/a39664b20bef4d32a897577f0127bda74d86b28f) in [PR #402](https://github.com/floriankreutzer/conference-manager/pull/402). This immutable reference records the inspected icon contract; the `main` links above locate its current owning source. Publication of the PR source alone does not establish merge, UI integration or deployment.
+
+See [the controlled upstream integration record](docs/upstream-integration-2027-01-01.md) for the reviewed upstream revision and preserved local entrypoints.
 
 ## Attribution and license
 

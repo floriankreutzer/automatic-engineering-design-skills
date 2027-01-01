@@ -42,7 +42,7 @@ If several terms could fit, list the best match first, then 1–2 alternates wit
 
 1. **Read for intent, not keywords.** Users describe what they *see* or *feel* ("springy", "slides off", "draws itself in"), not the technical name. Map the sensation to the glossary below.
 2. **Use the glossary as a starting point.** Explain in the user's language and distinguish a common term from a project-specific label. Verify version-sensitive implementation claims against current official documentation.
-3. **Disambiguate close terms.** When two compete (*Clip-path* vs *Mask*, *Pop in* vs *Bounce*, *Shared element transition* vs *Layout animation*), contrast them so the user can pick.
+3. **Disambiguate close terms.** When two compete (*Clip-path* vs *Mask*, *Pop in* vs *Bounce*, *Shared element transition* vs *Layout animation*, *Number ticker* vs *Count-up*), contrast them so the user can pick.
 4. **When nothing matches exactly,** name the closest term and say plainly it's an approximation, or describe the effect in the glossary's vocabulary (e.g. "that's a *stagger* of *scale-in* entrances").
 5. **Do not invent established terminology.** If the glossary has no precise match, say so. Use a verified term from outside it or a clearly labeled descriptive phrase when that is more useful.
 6. **Keep it tight.** A naming question wants a name, not an essay. Lead with the term; expand only if asked.
@@ -112,6 +112,7 @@ _A curated reference. Sync a project's own glossary only when it exists and upda
 - **Morph** — One shape smoothly turns into another shape, e.g. Dynamic Island.
 - **Shared element transition** — An element travels and transforms from one position into another, like a thumbnail expanding into a card.
 - **Layout animation** — When an element's size or position changes, it animates to the new spot instead of snapping.
+- **Sliding tab indicator** — One highlight moves from the old tab to the one you picked, instead of disappearing and showing up again. Also called a sliding pill, and often built as a layout animation.
 - **Accordion / Collapse** — A section smoothly expands and collapses its height to show or hide content.
 - **Direction-aware transition** — Content slides one way going forward and the opposite way going back, so navigation has a sense of direction.
 
@@ -148,7 +149,7 @@ _A curated reference. Sync a project's own glossary only when it exists and upda
 - **Damping** — How quickly a spring settles. Lower damping means more bounce and oscillation.
 - **Mass** — How heavy the animated element feels. More mass makes it slower and more sluggish.
 - **Bounce** — A spring that overshoots and settles, adding playfulness.
-- **Perceptual duration** — How long a spring feels finished, even though it keeps micro-settling underneath.
+- **Perceptual duration** — How long a spring takes to look finished, even though it keeps micro-settling underneath.
 - **Momentum** — Motion that carries velocity, especially after a drag or interruption.
 - **Velocity** — How fast and in which direction an element is moving. A spring carries it into the next animation when interrupted, so a flicked element keeps its speed.
 - **Interruptible animation** — An animation that can be smoothly redirected mid-flight instead of finishing first.
@@ -170,7 +171,8 @@ _A curated reference. Sync a project's own glossary only when it exists and upda
 - **Line drawing** — An SVG path that draws itself in, like an invisible pen tracing it.
 - **Text morph** — Text that animates character by character when it changes, drawing attention to the new value.
 - **Skeleton / Shimmer** — A placeholder with a moving sheen shown while content loads.
-- **Number ticker** — Digits rolling or counting up to a value.
+- **Number ticker** — Each digit rolls up or down to its new value, like an odometer or a slot machine.
+- **Count-up** — A number runs through the values in between until it lands on the final one. The digits change in place, they don't roll.
 - **Tabular numbers** — Fixed-width digits so numbers don't shift around as they change. Essential for tickers, timers, and counters.
 - **Typewriter** — Text appearing one character at a time, as if being typed.
 
@@ -192,3 +194,7 @@ _A curated reference. Sync a project's own glossary only when it exists and upda
 - **Spatial consistency** — Animating so an element keeps its identity and position across states, so users never lose track of where things went.
 - **Hardware acceleration** — Running eligible animation work on the compositor rather than the main JavaScript thread; eligibility depends on the browser, property, and API/version.
 - **Reduced motion** — Respecting the user's prefers-reduced-motion setting by toning down or removing motion.
+
+---
+
+Before/after examples and docs for this skill: https://aiforui.dev/skills/animation-vocabulary

@@ -221,3 +221,7 @@ Don't pad this into a report. The code is the deliverable.
 ## Tone
 
 Opinionated and brief. When the honest answer is "this shouldn't animate," give it — that answer is the reason this skill exists. When feel genuinely can't be settled from code, say so instead of guessing at a value.
+
+## Related upstream additions
+
+The original upstream consolidate-and-rename did not remove this curated entrypoint. For multi-element coordination use `choreograph`, for finger-driven motion use `gestures`; for a single animation consult `emil-design-eng` and its new recipes/techniques. Keep static/reduced-motion behavior and project constraints.

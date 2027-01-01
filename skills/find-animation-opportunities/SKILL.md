@@ -151,3 +151,7 @@ One short paragraph: how much motion the interface needs, whether it is already 
 ## Tone
 
 When feel can't be judged from code alone, say so instead of guessing. The goal is an interface people will happily use every day — and daily use argues for less motion, not more.
+
+## Related upstream focus
+
+`improve-animations` now also exposes a focused find mode. Keep opportunities read-only unless the user already authorized implementation. For grouped motion consult `choreograph` only when actual motion is justified.

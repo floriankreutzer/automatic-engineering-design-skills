@@ -99,7 +99,7 @@ Apple deliberately replaced the physics triplet (mass/stiffness/damping) with tw
 | Rotation | `0.8` | `0.4` |
 | Drawer / sheet | `0.8` | `0.3` |
 
-**Web mapping (Motion / Framer Motion):** the `bounce` + `duration` spring API maps closely to Apple's damping + response. A safe house style is `damping: 1.0` springs everywhere by default; reserve bounce for momentum-driven, physical interactions.
+**Web mapping (Motion / Framer Motion):** the `bounce` + `duration` spring API maps closely to Apple's damping + response. A safe house style is `bounce: 0` springs everywhere by default (Motion's `damping` is a physics coefficient, not Apple's damping ratio); reserve bounce for momentum-driven, physical interactions.
 
 ```js
 import { animate } from 'motion';
@@ -150,7 +150,6 @@ Note: the physics-textbook `v²/(2·decel)` is *not* what Apple ships — use th
 
 - **Enter and exit along the same path.** A panel that slides in from the right must dismiss to the right. In-from-right / out-the-bottom feels disconnected and confusing.
 - **Anchor interactions to their source.** A menu, popover, or sheet should originate from the element that triggered it — set `transform-origin` to the trigger, so the spatial relationship between button and content is obvious. (This is the same origin-awareness point as popovers scaling from their trigger, not their center.)
-- **Mirror the easing on reversible transitions** so the outbound path matches the return path (use inverse cubic-bézier control points for the two directions).
 
 ## 8. Hint in the direction of the gesture
 
@@ -178,7 +177,6 @@ function rubberband(overshoot, dimension, constant = 0.55) {
 
 Smoothness is about *what's in the frames*, not just the frame rate.
 
-- Keep the per-frame positional change below the perception threshold to avoid strobing.
 - First reduce excessive speed or travel. Use motion blur or stretch only when it serves the interaction, fits the brand, and has been measured on supported devices.
 - `requestAnimationFrame` is the web's display-synced clock (Apple uses `CADisplayLink`). Prefer `transform` and `opacity` for movement and fading; they can avoid layout work but are not cost-free. Use other properties only when the effect justifies their measured cost, and apply `will-change` selectively near an actual animation.
 
@@ -228,8 +226,10 @@ Keep layout transforms separate from animation-only wrappers; do not erase a tra
 @media (prefers-reduced-motion: reduce) {
   .sheet-motion { transition: opacity 200ms ease; transform: none; }
 }
-@media (prefers-reduced-transparency: reduce) {
-  .toolbar { background: white; backdrop-filter: none; }
+/* After the light and dark rules, so these win. Set both the surface and its
+   text, once per theme, or dark mode ends up with light text on white. */
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
+  .toolbar { background: Canvas; color: CanvasText; backdrop-filter: none; }
 }
 ```
 
@@ -298,3 +298,9 @@ Tactical rules that serve these:
 | Translucent chrome | Optional `backdrop-filter` layer | retain solid surfaces when clearer or cheaper |
 | Type tracking | Project tokens, adjusted for the actual font | inspect supported sizes and languages |
 | Reduced motion | Cross-fade, not slide/spring | `@media (prefers-reduced-motion)` |
+
+---
+
+Before/after examples and docs for this skill: https://aiforui.dev/skills/apple-design
+
+Place solid-surface overrides after theme rules. Match `color-scheme` or use the existing theme’s surface/text tokens; verify light and dark plus combined accessibility preferences without creating an unsupported theme.

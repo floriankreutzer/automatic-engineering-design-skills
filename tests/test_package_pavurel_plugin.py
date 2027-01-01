@@ -31,9 +31,9 @@ BASELINE_RESOURCES = {
     "apple-design": [],
     "ask-sonner": ["API.md"],
     "break-ui": ["CATALOG.md"],
-    "emil-design-eng": ["references/component-patterns.md"],
+    "emil-design-eng": ["RECIPES.md", "TECHNIQUES.md", "references/component-patterns.md"],
     "find-animation-opportunities": [],
-    "improve-animations": ["AUDIT.md", "PLAN-TEMPLATE.md"],
+    "improve-animations": ["AUDIT.md", "PLAN-TEMPLATE.md", "FIND.md", "INTERRUPT.md", "PERFORMANCE.md", "REMOVE.md", "REVIEW.md", "RULES.md"],
     "mobile-native": [],
     "pavurel-app-design": [
         "references/customer.md", "references/platform.md", "references/repository-sources.md",
@@ -45,6 +45,13 @@ BASELINE_RESOURCES = {
     "review-animations": ["STANDARDS.md"],
     "workplace-app-design": ["references/required-design-review.md"],
     "write-swift": [],
+    "ask-emil": [],
+    "choreograph": ["RECIPES.md"],
+    "find-me-a-prompt": [],
+    "fix-layout-shift": ["CATALOG.md"],
+    "gestures": [],
+    "learn-taste": [],
+    "ui-research": [],
 }
 EXPECTED_SKILLS = set(BASELINE_RESOURCES) | {"impeccable", "design-taste-frontend"}
 

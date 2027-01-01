@@ -13,7 +13,7 @@ A compact reference, not a substitute for the installed version's types. Check t
 | `id` | `string` | – | Toaster id, targeted by `toast()`'s `toasterId` option. |
 | `position` | `string` | `'bottom-right'` | `top-left`, `top-center`, `top-right`, `bottom-left`, `bottom-center`, `bottom-right`. |
 | `closeButton` | `boolean` | `false` | Adds a close button to all toasts. |
-| `offset` | `string \| number \| object` | `'32px'` | Offset from screen edges. Object form is per-side: `{ bottom: '24px', right: '16px' }`. |
+| `offset` | `string \| number \| object` | version-dependent | Offset from screen edges. Object form is per-side: `{ bottom: '24px', right: '16px' }`. |
 | `mobileOffset` | `string \| number \| object` | `'16px'` | Offset when screen width < 600px. |
 | `swipeDirections` | `array` | based on position | Allowed swipe-to-dismiss directions. |
 | `dir` | `string` | `'ltr'` | Text directionality. |
@@ -47,7 +47,7 @@ A compact reference, not a substitute for the installed version's types. Check t
 | `style` | `object` | – | Inline styles for the toast. |
 | `classNames` | `object` | – | Classes per part: `{ toast, title, description, actionButton, cancelButton, closeButton }`. Check computed styles before adding targeted specificity overrides. |
 | `unstyled` | `boolean` | `false` | Removes all default styles. |
-| `onDismiss` | `(toast) => void` | – | Fires when the close button is clicked or the toast is swiped away. |
+| `onDismiss` | `(toast) => void` | – | Fires when the close button is clicked, the toast is swiped away, or `toast.dismiss()` closes it. |
 | `onAutoClose` | `(toast) => void` | – | Fires when the toast closes automatically after `duration`. |
 
 ## Functions
@@ -60,5 +60,5 @@ A compact reference, not a substitute for the installed version's types. Check t
 | `toast.promise(promise, { loading, success, error })` | Loading toast that resolves with the promise; `success`/`error` accept strings, JSX, functions of the result, or objects of toast options. |
 | `toast.custom((t) => jsx, opts?)` | Headless toast — your JSX, Sonner's behavior. |
 | `toast.dismiss(id?)` | Dismiss one toast, or all when called without an id. |
-| `toast.getActiveToasts()` | All active toasts, usable outside React. |
+| `toast.getToasts()` | Upstream describes active toasts; verify exported methods in the installed version. `toast.getHistory()` is described as including dismissed ones. |
 | `useSonner()` | React hook returning `{ toasts }`. |

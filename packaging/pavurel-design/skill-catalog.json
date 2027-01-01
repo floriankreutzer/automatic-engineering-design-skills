@@ -54,6 +54,14 @@
       ]
     },
     {
+      "name": "ask-emil",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "references/skill-policy.md"
+      ]
+    },
+    {
       "name": "ask-sonner",
       "files": [
         "API.md",
@@ -72,13 +80,24 @@
       ]
     },
     {
+      "name": "choreograph",
+      "files": [
+        "RECIPES.md",
+        "SKILL.md",
+        "agents/openai.yaml",
+        "references/skill-policy.md"
+      ]
+    },
+    {
       "name": "design-taste-frontend",
       "vendor_lock": true
     },
     {
       "name": "emil-design-eng",
       "files": [
+        "RECIPES.md",
         "SKILL.md",
+        "TECHNIQUES.md",
         "agents/openai.yaml",
         "references/component-patterns.md",
         "references/skill-policy.md"
@@ -93,6 +112,31 @@
       ]
     },
     {
+      "name": "find-me-a-prompt",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "references/skill-policy.md"
+      ]
+    },
+    {
+      "name": "fix-layout-shift",
+      "files": [
+        "CATALOG.md",
+        "SKILL.md",
+        "agents/openai.yaml",
+        "references/skill-policy.md"
+      ]
+    },
+    {
+      "name": "gestures",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "references/skill-policy.md"
+      ]
+    },
+    {
       "name": "impeccable",
       "vendor_lock": true
     },
@@ -100,7 +144,21 @@
       "name": "improve-animations",
       "files": [
         "AUDIT.md",
+        "FIND.md",
+        "INTERRUPT.md",
+        "PERFORMANCE.md",
         "PLAN-TEMPLATE.md",
+        "REMOVE.md",
+        "REVIEW.md",
+        "RULES.md",
+        "SKILL.md",
+        "agents/openai.yaml",
+        "references/skill-policy.md"
+      ]
+    },
+    {
+      "name": "learn-taste",
+      "files": [
         "SKILL.md",
         "agents/openai.yaml",
         "references/skill-policy.md"
@@ -158,6 +216,14 @@
       "files": [
         "SKILL.md",
         "STANDARDS.md",
+        "agents/openai.yaml",
+        "references/skill-policy.md"
+      ]
+    },
+    {
+      "name": "ui-research",
+      "files": [
+        "SKILL.md",
         "agents/openai.yaml",
         "references/skill-policy.md"
       ]

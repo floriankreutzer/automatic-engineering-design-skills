@@ -424,3 +424,7 @@ For touch interactions, use a physical target device when an authorized setup is
 | Motion or a paint-heavy effect drops frames | Check versions, profile the affected case, then make a targeted change. |
 
 Do not treat taste preferences as automatic merge blockers. Report exactly what was inspected, run or observed and any remaining device/browser limitations.
+
+## Upstream single-interaction build sequence
+
+Use the existing project stack and the animation decision framework above. After deciding motion is useful, choose the cheapest suitable driver, property, timing and interruption/exit strategy. Validate reduced motion and keyboard/pointer behavior. Use the newly reviewed [recipes](RECIPES.md) and [techniques](TECHNIQUES.md) as examples, not mandated dependencies or fixed token values. For grouped sequences use `choreograph`; for direct manipulation use `gestures`. Preserve `animate` for established build routing.

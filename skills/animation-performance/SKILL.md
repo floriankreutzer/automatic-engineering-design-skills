@@ -234,3 +234,7 @@ Verified: from code / needs a device recording
 ```
 
 Prioritize functional/accessibility regressions first, then measured performance impact. Distinguish a code-level risk from observed dropped frames. For an audit-only request, report findings; if fixes are already authorized, apply and verify the scoped changes without asking again.
+
+## Related upstream focus
+
+For interrupted motion and unnecessary animations, apply the scoped `improve-animations` modes as appropriate. Continue to verify the installed motion engine and traces rather than prescribing an upgrade.
